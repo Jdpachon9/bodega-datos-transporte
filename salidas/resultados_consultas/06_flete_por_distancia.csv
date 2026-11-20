@@ -1,0 +1,5 @@
+﻿rango_distancia;despachos;km_promedio;toneladas;flete_por_ton_km
+1. Menos de 200 km;175550;92.0;24641781.6;573.74
+2. De 200 a 500 km;171085;357.0;15290806.5;234.73
+3. De 500 a 900 km;120510;640.0;10944442.3;199.46
+4. Mas de 900 km;77332;1025.0;6481336.4;167.38

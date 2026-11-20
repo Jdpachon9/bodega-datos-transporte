@@ -1,0 +1,14 @@
+﻿dq_id;tabla_origen;regla;severidad;filas_afectadas
+1;staging.stg_pesaje;Registros extraidos a la capa de aterrizaje;INFO;10925770
+2;staging.stg_carga;Registros extraidos a la capa de aterrizaje;INFO;1048001
+5;staging.stg_tiempos;Registros extraidos a la capa de aterrizaje;INFO;836013
+3;staging.stg_despachos;Registros extraidos a la capa de aterrizaje;INFO;90526
+9;fact_pesaje;Rechazo por fecha invalida, fuera de rango o peso no positivo;ERROR;17984
+13;fact_tiempos_logisticos;Viajes descartados por duracion nula o superior a 240 horas;ADVERTENCIA;5544
+6;staging.stg_empresas;Registros extraidos a la capa de aterrizaje;INFO;4672
+10;fact_pesaje;Registros sin peso maximo permitido en la fuente;ADVERTENCIA;1920
+4;staging.stg_despachos;Filas con desplazamiento de columnas corregido;ADVERTENCIA;774
+11;fact_despacho_carga;Rechazo por periodo o kilogramos no convertible;ERROR;62
+8;dim_geografia;Codigos territoriales sin nombre de departamento en las fuentes;ADVERTENCIA;3
+7;staging.stg_empresas;Filas malformadas descartadas en la extraccion;ERROR;1
+12;fact_tiempos_logisticos;Rechazo por fecha o tiempos no convertibles;ERROR;0
