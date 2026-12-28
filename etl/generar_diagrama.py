@@ -3,6 +3,8 @@ import re
 import sqlite3
 import subprocess
 
+from firma import firmar
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(RAIZ, "salidas", "transporte.db")
 OUT = os.path.join(RAIZ, "salidas")
@@ -56,5 +58,6 @@ with open(ruta_dot, "w", encoding="utf-8") as fh:
 for fmt in ("png", "svg"):
     subprocess.run(["dot", f"-T{fmt}", ruta_dot, "-o",
                     os.path.join(OUT, f"diagrama_relacional.{fmt}")], check=True)
+firmar(os.path.join(OUT, "diagrama_relacional.png"))
 print(f"Diagrama generado: {len(tablas)} tablas -> salidas/diagrama_relacional.png|svg")
 cx.close()

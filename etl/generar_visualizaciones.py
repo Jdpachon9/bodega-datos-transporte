@@ -5,6 +5,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FuncFormatter
 
+from firma import firmar
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(RAIZ, "salidas", "transporte.db")
 OUT = os.path.join(RAIZ, "salidas", "visualizaciones")
@@ -25,6 +27,7 @@ def guardar(fig, nombre):
     fig.tight_layout()
     fig.savefig(os.path.join(OUT, nombre), dpi=165, bbox_inches="tight", facecolor="white")
     plt.close(fig)
+    firmar(os.path.join(OUT, nombre))
     print("  " + nombre)
 
 d = q("""SELECT g.departamento, SUM(f.toneladas)/1000000.0

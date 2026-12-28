@@ -1,3 +1,5 @@
+<p><a href="https://github.com/Jdpachon9"><picture><source media="(prefers-color-scheme: dark)" srcset="salidas/marca/jd-linea-claro.svg"><img src="salidas/marca/jd-linea.svg" alt="Juan David Pachón Moya" height="32"></picture></a></p>
+
 # Bodega de datos del transporte de carga en Colombia
 
 El transporte de carga por carretera cuenta con datos públicos, pero distribuidos en cinco fuentes que no coinciden en estructura, fechas ni códigos. Este proyecto las integra en un solo modelo dimensional para responder preguntas que exigen cruzarlas: de dónde sale la carga, dónde se concentra el sobrepeso, cuánto tiempo se pierde en espera y cómo cambia el flete con la distancia.
